@@ -1,0 +1,23 @@
+name: movieCount
+entity_id: Nbr-DGRgiWXXiDqV1ZUa5
+creator_id: api-key-user-17192d73-b8a8-4886-acba-a00a78be70c9@api-key.invalid
+display: table
+collection_id: pgWwyeqDhVSI49sGE1fVM
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: Pagila
+  stages:
+  - aggregation:
+    - - count
+      - name: movies
+    source-table:
+    - Pagila
+    - public
+    - film
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings: {}
+serdes/meta:
+- model: Card
+type: question

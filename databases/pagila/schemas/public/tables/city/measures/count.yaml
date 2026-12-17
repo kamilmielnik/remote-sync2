@@ -1,0 +1,17 @@
+creator_id: kamil@metabase.com
+definition:
+  database: Pagila
+  stages:
+  - aggregation:
+    - - count
+      - {}
+    source-table:
+    - Pagila
+    - public
+    - city
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+entity_id: I5-HUWEigf8drg6iEA5mp
+name: Count
+serdes/meta:
+- model: Measure

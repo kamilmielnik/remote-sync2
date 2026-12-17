@@ -1,0 +1,6 @@
+name: 'Data App: movie-count'
+entity_id: pgWwyeqDhVSI49sGE1fVM
+slug: data_app__movie_count
+namespace: data-apps
+serdes/meta:
+- model: Collection

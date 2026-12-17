@@ -1,0 +1,8 @@
+collection_id: librarylibrarydatadat
+is_published: true
+table_id:
+- Pagila
+- public
+- film
+serdes/meta:
+- model: TableUserSettings

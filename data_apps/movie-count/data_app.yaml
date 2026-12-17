@@ -1,0 +1,10 @@
+allowed_hosts: []
+collection: pgWwyeqDhVSI49sGE1fVM
+description: Number of movies in the Pagila film table.
+entity_id: acKo2BrrmU22pPGrbvsC9
+name: Movie count
+path: dist/index.js
+slug: movie-count
+version: 1
+serdes/meta:
+- model: DataApp
